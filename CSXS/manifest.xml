@@ -18,8 +18,8 @@
     </Abstract>
 
     <ExtensionList>
-        <Extension Id="ai_layout_panel" Version="4.1.1"/>
-        <Extension Id="ai_layout_dialog" Version="4.1.1"/>
+        <Extension Id="ai_layout_panel" Version="4.2.0"/>
+        <Extension Id="ai_layout_dialog" Version="4.2.0"/>
     </ExtensionList>
     <ExecutionEnvironment>
         <HostList>
@@ -51,7 +51,7 @@
                 </Lifecycle>
                 <UI>
                     <Type>Panel</Type>
-                    <Menu>ai_layout 4.1.1</Menu>
+                    <Menu>ai_layout 4.2.0</Menu>
                     <Geometry>
                         <Size>
                             <Width>320</Width>
