@@ -155,7 +155,7 @@ function main() {
      у: 'u', Ф: 'F', ф: 'f', Х: 'H', х: 'h', Ц: 'C', ц: 'c', Ч: 'CH', ч: 'ch', Ш: 'SH',
      ш: 'sh', Щ: 'SHH', щ: 'shh', Ъ: '', ъ: '', Ы: 'IY', ы: 'iy', Ь: '', ь: '',
      Э: 'E', э: 'e', Ю: 'YU', ю: 'yu', Я: 'YA', я: 'ya',
-     ".": "", ",": "", ":": "", ";": "", "'": "", '"': '', "(": "", ")": ""
+     ".": "", ",": "", ":": "", ";": "", "'": "", '"': '', "(": "", ")": "",
     };
     outer:  for (var i = 0; i < txtArr.length; i++) {
      var item = txtArr[i];
@@ -221,7 +221,7 @@ function main() {
       name: colName,
       color: $(this).css('color'),
       bg: $(this).css('background-color'),
-      cmyk: cmykComponents
+      cmyk: cmykComponents,
      };
      j++;
     });
@@ -270,7 +270,7 @@ function main() {
    function defTxt() {
     return {
      fileName: 'out_000000_client_maket',
-     layoutName: '000000 КЛИЕНТ МАКЕТ'
+     layoutName: '000000 КЛИЕНТ МАКЕТ',
     };
    }
 
@@ -280,7 +280,7 @@ function main() {
      {name: 'M', color: 'white', bg: 'magenta', cmyk: '0,100,0,0'},
      {name: 'Y', color: 'black', bg: 'yellow', cmyk: '0,0,100,0'},
      {name: 'K', color: 'white', bg: 'black', cmyk: '0,0,0,100'},
-     {name: 'W', color: 'black', bg: 'rgb(243, 236, 239)', cmyk: '3,6,2,0'}
+     {name: 'W', color: 'black', bg: 'rgb(243, 236, 239)', cmyk: '3,6,2,0'},
      // {name: "L", color: "black", bg: "rgb(255, 128, 128)", cmyk: "0,50,50,0"},
      // {name: "Pr", color: "black", bg: "rgb(128, 255, 128)", cmyk: "50,0,50,0"},
     ];
@@ -310,14 +310,14 @@ function main() {
      shift_5: 1,
      shift_6: 1,
      shift_7: 1,
-     shift_8: 1
+     shift_8: 1,
     };
    }
 
    function defSel() {
     return {
      engineList: 'soloflex',
-     z: 270
+     z: 270,
     };
    }
 
@@ -356,13 +356,13 @@ function main() {
 
     $('input[type=number]').each(function () {
      /*          for (var key in obj) {
-                var re = /shift_\d/;
-                if (key == $(this).attr('id') && !($(this).attr('id').match(re))) {
-                 $(this).val(obj[key]);
-                } else if ($(this).attr('id').match(re)) {
-                 $(this).val(+obj[key]);
-                }
-               }*/
+      var re = /shift_\d/;
+      if (key == $(this).attr('id') && !($(this).attr('id').match(re))) {
+      $(this).val(obj[key]);
+      } else if ($(this).attr('id').match(re)) {
+      $(this).val(+obj[key]);
+      }
+      }*/
      for (var key in obj) {
       if (key == $(this).attr('id')) {
        $(this).val(obj[key]);
@@ -467,36 +467,36 @@ function main() {
       260, 270, 280, 290,
       300, 310, 315, 320, 330, 340, 350, 360, 370, 380, 390,
       400, 410, 415, 420, 430, 440, 450, 460, 480,
-      500, 510, 520, 540, 560, 580, 600
+      500, 510, 520, 540, 560, 580, 600,
      ],
      /*     "soloflex": [ // формный цилиндр Soloflex800 полиграф
-           270, 280, 285, 290,
-           300, 305, 310, 315, 320, 325, 330, 335, 340, 345, 350, 360, 370, 380, 390,
-           400, 410, 420, 430, 440, 450, 460, 480, 495,
-           500, 520, 530, 540, 560,
-           600
-          ],*/
-/*     "miraflex": [ // формный цилиндр Miraflex
+      270, 280, 285, 290,
+      300, 305, 310, 315, 320, 325, 330, 335, 340, 345, 350, 360, 370, 380, 390,
+      400, 410, 420, 430, 440, 450, 460, 480, 495,
+      500, 520, 530, 540, 560,
+      600
+      ],*/
+     /*     "miraflex": [ // формный цилиндр Miraflex
       300, 320, 330, 340, 345, 350, 360, 370, 380, 390,
       400, 410, 420, 430, 440, 450, 460, 470, 480,
       500, 520, 530, 540, 550, 560, 580,
       600, 640, 700
-     ],*/
+      ],*/
      "proflex": [ // Хлюпино, Одинцово
       350, 360, 370, 380,
       420, 440, 480,
       500, 510, 520, 546, 550, 560, 570, 580, 590,
       600, 610, 634, 640, 680,
-      760
+      760,
      ],
 
      "bizCanter": [ // Щелково Бизнес Цэнтр todo: уточнить название машины
       380, 390,
       400, 410, 420, 430, 440, 450, 460, 470, 480, 490,
-      500, 510, 520, 530, 540, 550, 560,
+      500, 510, 520, 530, 540, 550, 560, 570, 590,
       600, 610, 620, 630, 640,
       700,
-      580, 660, 720, 750 // !! толщина полимера 1,7 мм !! это 4 вала, которые пришли в комплекте с машиной
+      580, 660, 720, 750, // !! толщина полимера 1,7 мм !! это 4 вала, которые пришли в комплекте с машиной
      ],
     };
 
@@ -3586,7 +3586,7 @@ function main() {
      ' 9600': '2,0,14,8',
      ' 9601': '1,0,12,9',
      ' 9602': '0,0,13,14',
-     ' 9603': '0,1,11,14'
+     ' 9603': '0,1,11,14',
     };
    }
 
@@ -3639,11 +3639,11 @@ function jsx_makeLayout(str) {
   var d = activeDocument;
   d.rulerOrigin = [
    d.rulerOrigin[0],
-   d.height - +str.nmb.margTop * PT_TO_MM
+   d.height - +str.nmb.margTop * PT_TO_MM,
   ];
   d.artboards[d.artboards.getActiveArtboardIndex()].rulerOrigin = [
    d.artboards[d.artboards.getActiveArtboardIndex()].rulerOrigin[0],
-   str.nmb.margTop * PT_TO_MM
+   str.nmb.margTop * PT_TO_MM,
   ];
  }());
 
@@ -3683,7 +3683,7 @@ function jsx_makeLayout(str) {
   }
 
   doc.artboards[0].rulerOrigin = doc.rulerOrigin = [
-   (+opts.nmb.margLeft + +opts.nmb.railWidth + +opts.nmb.indentIn) * PT_TO_MM, docH - opts.nmb.margTop * PT_TO_MM
+   (+opts.nmb.margLeft + +opts.nmb.railWidth + +opts.nmb.indentIn) * PT_TO_MM, docH - opts.nmb.margTop * PT_TO_MM,
   ];
 
   try {
@@ -3833,7 +3833,7 @@ function jsx_makeLayout(str) {
   topGuide = lay.pathItems.add();
   topGuide.setEntirePath([
    [topX, topY],
-   [topX + topLen, topY]
+   [topX + topLen, topY],
   ]);
   topGuide.guides = true;
 
@@ -3849,7 +3849,7 @@ function jsx_makeLayout(str) {
   leftGuide = lay.pathItems.add();
   leftGuide.setEntirePath([
    [leftX, leftY],
-   [leftX, leftY + leftLen]
+   [leftX, leftY + leftLen],
   ]);
   leftGuide.guides = true;
 
@@ -3860,7 +3860,7 @@ function jsx_makeLayout(str) {
    var duplGuide = leftGuide.duplicate();
    duplGuide.position = [
     (leftGuide.position[0] + +opts.nmb.layoutWidth * i) * PT_TO_MM,
-    leftGuide.position[1]
+    leftGuide.position[1],
    ];
   }
 
@@ -3932,7 +3932,7 @@ function jsx_makeLayout(str) {
   var mainGrCopy = mainGr.duplicate();
   mainGrCopy.position = [
    railGr.position[0] + (+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.indentIn * 2 + +opts.nmb.railWidth) * PT_TO_MM,
-   railGr.position[1]
+   railGr.position[1],
   ];
 
   colorGr.translate((+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.indentIn * 2 + +opts.nmb.railWidth) * PT_TO_MM,
@@ -4082,7 +4082,7 @@ function jsx_makeLayout(str) {
    labelGr.rotate(90, true);
    labelGr.position = [
     (-opts.nmb.indentIn - opts.nmb.railWidth + 0.5 * +opts.nmb.railWidth / 3) * PT_TO_MM - calcCharSize(labelGr.pageItems[0]).top,
-    (-(opts.sel.z - 6 - +opts.nmb.crossWidth) / 2 + 2.5) * PT_TO_MM + colorGr.height
+    (-(opts.sel.z - 6 - +opts.nmb.crossWidth) / 2 + 2.5) * PT_TO_MM + colorGr.height,
    ];
 
    /* for (var l = 0; l < colArr.length; l++) {
@@ -4099,10 +4099,10 @@ function jsx_makeLayout(str) {
    var str = (opts.txt.layoutName + ' ' + formatDate2(new Date())).replace(/_/gmi, '  ');
    var title = titleGr.textFrames.add();
    var titleTmplRect = [ // top, left, width, height
-    (-(+opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth / 2 - 3) * PT_TO_MM,
-    (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
-    opts.nmb.railWidth * PT_TO_MM,
-    ((opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth - 15) * PT_TO_MM
+   (-(+opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth / 2 - 3) * PT_TO_MM,
+   (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
+   opts.nmb.railWidth * PT_TO_MM,
+   ((opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth - 15) * PT_TO_MM
    ];
    var titleCharSize;
    var titleFrameSize;
@@ -4125,50 +4125,50 @@ function jsx_makeLayout(str) {
 
    // tune text frame width
    while (calcCharSize(title).h * MM_TO_PT > opts.nmb.railWidth - 1.5) {
-    fontSize -= 0.1;
-    title.textRange.characterAttributes.size = fontSize;
+   fontSize -= 0.1;
+   title.textRange.characterAttributes.size = fontSize;
    }
    // tune text frame height
    while (__getFrameSize(title)[3] > titleTmplRect[3]) {
-    fontSize -= 0.1;
-    title.textRange.characterAttributes.size = fontSize;
+   fontSize -= 0.1;
+   title.textRange.characterAttributes.size = fontSize;
    }
 
    titleCharSize = calcCharSize(title);
    titleFrameSize = __getFrameSize(title);
 
    title.position = [
-    titleTmplRect[1] - calcCharSize(title).top + (+opts.nmb.railWidth * PT_TO_MM - calcCharSize(title).h) / 2,
-    titleTmplRect[0] - opts.sel.z * PT_TO_MM / 2 + Math.abs(title.geometricBounds[1] - title.geometricBounds[3]) + +opts.nmb.crossWidth * 4 * PT_TO_MM
+   titleTmplRect[1] - calcCharSize(title).top + (+opts.nmb.railWidth * PT_TO_MM - calcCharSize(title).h) / 2,
+   titleTmplRect[0] - opts.sel.z * PT_TO_MM / 2 + Math.abs(title.geometricBounds[1] - title.geometricBounds[3]) + +opts.nmb.crossWidth * 4 * PT_TO_MM
    ];
 
    for (i = 0; i < opts.col.length; i++) {
-    var obj = opts.col[i];
-    if (obj.name != 'Pr' && obj.name != 'L') continue;
+   var obj = opts.col[i];
+   if (obj.name != 'Pr' && obj.name != 'L') continue;
 
-    for (var i = 0, titleWhiteCount = 0; i < col.length; i++) {
-     var obj = col[i];
-     if (obj.name.match(/^Pr(#\d)?$/) || obj.name.match(/^L(#\d)?/)) { // !!! Pr - primer but no Process colors
-      if (titleWhiteCount == 0) {
-       var tmpTitleDupl = title.duplicate();
+   for (var i = 0, titleWhiteCount = 0; i < col.length; i++) {
+   var obj = col[i];
+   if (obj.name.match(/^Pr(#\d)?$/) || obj.name.match(/^L(#\d)?/)) { // !!! Pr - primer but no Process colors
+   if (titleWhiteCount == 0) {
+   var tmpTitleDupl = title.duplicate();
 
-       tmpTitleDupl.textRange.characterAttributes.fillColor = getColor('white');
-       tmpTitleDupl.textRange.characterAttributes.overprintFill = false;
-       tmpTitleDupl.move(titleGr, ElementPlacement.PLACEATEND);
-       titleWhiteCount++;
-      }
-     } else {
-      var tmpTitleDupl = title.duplicate();
+   tmpTitleDupl.textRange.characterAttributes.fillColor = getColor('white');
+   tmpTitleDupl.textRange.characterAttributes.overprintFill = false;
+   tmpTitleDupl.move(titleGr, ElementPlacement.PLACEATEND);
+   titleWhiteCount++;
+   }
+   } else {
+   var tmpTitleDupl = title.duplicate();
 
-      tmpTitleDupl.textRange.characterAttributes.fillColor = getColor(obj.name, obj.cmyk.split(','), 100);
-      tmpTitleDupl.textRange.characterAttributes.overprintFill = true;
-     }
-    }
-    title.remove();
-    break;
+   tmpTitleDupl.textRange.characterAttributes.fillColor = getColor(obj.name, obj.cmyk.split(','), 100);
+   tmpTitleDupl.textRange.characterAttributes.overprintFill = true;
+   }
+   }
+   title.remove();
+   break;
    }
 
-  }*/
+   }*/
 
   function __addTitle(opts, titleGr) {
    var fontSize = 16;
@@ -4178,7 +4178,7 @@ function jsx_makeLayout(str) {
     (-(+opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth / 2 - 3) * PT_TO_MM,
     (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
     opts.nmb.railWidth * PT_TO_MM,
-    ((opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth - 15) * PT_TO_MM
+    ((opts.sel.z - DISTORS) / 2 - opts.nmb.crossWidth - 15) * PT_TO_MM,
    ];
    var titleCharSize;
    var titleFrameSize;
@@ -4228,7 +4228,7 @@ function jsx_makeLayout(str) {
 
    title.position = [
     titleTmplRect[1] - calcCharSize(title).top + (+opts.nmb.railWidth * PT_TO_MM - calcCharSize(title).h) / 2,
-    titleTmplRect[0] - opts.sel.z * PT_TO_MM / 2 + Math.abs(title.geometricBounds[1] - title.geometricBounds[3]) + +opts.nmb.crossWidth * 4 * PT_TO_MM
+    titleTmplRect[0] - opts.sel.z * PT_TO_MM / 2 + Math.abs(title.geometricBounds[1] - title.geometricBounds[3]) + +opts.nmb.crossWidth * 4 * PT_TO_MM,
    ];
 
    for (i = 0; i < opts.col.length; i++) {
@@ -4256,39 +4256,39 @@ function jsx_makeLayout(str) {
    var shift_count = 1;
 
    for (var i = 0; i < arr.length; i++) {
-    var obj = arr[i];
+   var obj = arr[i];
 
-    if (obj.name == 'Pr') continue;
+   if (obj.name == 'Pr') continue;
 
-    var rail = railGr.pathItems.rectangle(
-     opts.nmb['shift_' + shift_count] * PT_TO_MM,
-     (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
-     opts.nmb.railWidth * PT_TO_MM,
-     (opts.sel.z - DISTORS) * PT_TO_MM
-    );
-    rail.name = 'rail_' + obj.name;
-    var cmykArr = obj.cmyk.split(',');
-    if (obj.name.match(/^L(#\d)?$/)) {
-     rail.fillColor = getColor(obj.name, cmykArr, 100);
-    } else {
-     rail.fillColor = getColor(obj.name, cmykArr, 20);
-    }
+   var rail = railGr.pathItems.rectangle(
+   opts.nmb['shift_' + shift_count] * PT_TO_MM,
+   (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
+   opts.nmb.railWidth * PT_TO_MM,
+   (opts.sel.z - DISTORS) * PT_TO_MM
+   );
+   rail.name = 'rail_' + obj.name;
+   var cmykArr = obj.cmyk.split(',');
+   if (obj.name.match(/^L(#\d)?$/)) {
+   rail.fillColor = getColor(obj.name, cmykArr, 100);
+   } else {
+   rail.fillColor = getColor(obj.name, cmykArr, 20);
+   }
 
-    rail.stroked = false;
-    rail.fillOverprint = true;
+   rail.stroked = false;
+   rail.fillOverprint = true;
 
-    shift_count++;
+   shift_count++;
    }
    var railTopLine = railGr.pathItems.rectangle(
-    0,
-    (-opts.nmb.railWidth / 2 - opts.nmb.indentIn - 0.1) * PT_TO_MM,
-    0.2 * PT_TO_MM,
-    (opts.sel.z - DISTORS) * PT_TO_MM);
+   0,
+   (-opts.nmb.railWidth / 2 - opts.nmb.indentIn - 0.1) * PT_TO_MM,
+   0.2 * PT_TO_MM,
+   (opts.sel.z - DISTORS) * PT_TO_MM);
    railTopLine.name = 'rail_topLine';
    railTopLine.fillColor = makeSpot('film', [0, 0, 0, 30], 100);
    railTopLine.fillOverprint = false;
    railTopLine.stroked = false;
-  }*/
+   }*/
 
   function __getLakPrimerLay(layNames, parentObject) {
    var lay = false;
@@ -4317,7 +4317,7 @@ function jsx_makeLayout(str) {
      0,
      (-opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
      opts.nmb.railWidth * PT_TO_MM,
-     (opts.sel.z - DISTORS) * PT_TO_MM
+     (opts.sel.z - DISTORS) * PT_TO_MM,
     );
     rail.name = 'rail_' + obj.name;
     var cmykArr = obj.cmyk.split(',');
@@ -4340,7 +4340,7 @@ function jsx_makeLayout(str) {
      0.2 * PT_TO_MM,
      (opts.sel.z - DISTORS) * PT_TO_MM);
     railTopLine.name = 'rail_topLine';
-    railTopLine.fillColor = makeCMYK([0,0,0,0]);
+    railTopLine.fillColor = makeCMYK([0, 0, 0, 0]);
     railTopLine.fillOverprint = false;
     railTopLine.stroked = false;
    }
@@ -4358,7 +4358,7 @@ function jsx_makeLayout(str) {
     +opts.nmb.crossWidth * PT_TO_MM,
     -opts.nmb.crossWidth * PT_TO_MM / 2,
     +opts.nmb.crossWidth * PT_TO_MM,
-    +opts.nmb.crossWidth * PT_TO_MM
+    +opts.nmb.crossWidth * PT_TO_MM,
    );
    crossBg.stroked = false;
    crossBg.name = '__cross-bg__';
@@ -4370,7 +4370,7 @@ function jsx_makeLayout(str) {
      +opts.nmb.crossWidth * PT_TO_MM,
      -opts.nmb.crossWidth * PT_TO_MM / 2,
      +opts.nmb.crossWidth * PT_TO_MM,
-     +opts.nmb.crossWidth * PT_TO_MM
+     +opts.nmb.crossWidth * PT_TO_MM,
     );
 
     crossCircle.name = '__cross-circle__';
@@ -4422,7 +4422,7 @@ function jsx_makeLayout(str) {
 
     line.setEntirePath([
      [0, 0],
-     [0, +opts.nmb.crossWidth * PT_TO_MM]
+     [0, +opts.nmb.crossWidth * PT_TO_MM],
     ]);
 
     var lineClon = line.duplicate();
@@ -4455,7 +4455,7 @@ function jsx_makeLayout(str) {
 
    crossGr.position = [
     (-opts.nmb.railWidth - opts.nmb.indentIn + (+opts.nmb.railWidth - opts.nmb.crossWidth) / 2) * PT_TO_MM,
-    -(+opts.sel.z - DISTORS - opts.nmb.crossWidth) / 2 * PT_TO_MM
+    -(+opts.sel.z - DISTORS - opts.nmb.crossWidth) / 2 * PT_TO_MM,
    ];
 
    var crossGrTop = crossGr.duplicate(),
@@ -4486,7 +4486,7 @@ function jsx_makeLayout(str) {
 
     dot.position = [
      (railWidth + indentIn / 2 - DOT_DIAMETER / 2) * PT_TO_MM,
-     -(z - DISTORS - DOT_DIAMETER) / 2 * PT_TO_MM
+     -(z - DISTORS - DOT_DIAMETER) / 2 * PT_TO_MM,
     ];
 
     for (var i = 0; i < streamsNumb; i++) {
@@ -4549,13 +4549,13 @@ function jsx_makeLayout(str) {
      var lightGr = trafficLightsGr.groupItems.add();
 
      var lightBg = lightGr.pathItems.ellipse(
-      -lightShift, (BASE_W - LIGHT_BG_D) / 2, LIGHT_BG_D, LIGHT_BG_D
+      -lightShift, (BASE_W - LIGHT_BG_D) / 2, LIGHT_BG_D, LIGHT_BG_D,
      );
      var lightStroke = lightGr.pathItems.ellipse(
-      -lightShift - (LIGHT_BG_D - LIGHT_STROKE_D) / 2, (BASE_W - LIGHT_STROKE_D) / 2, LIGHT_STROKE_D, LIGHT_STROKE_D
+      -lightShift - (LIGHT_BG_D - LIGHT_STROKE_D) / 2, (BASE_W - LIGHT_STROKE_D) / 2, LIGHT_STROKE_D, LIGHT_STROKE_D,
      );
      var light = lightGr.pathItems.ellipse(
-      -lightShift - (LIGHT_BG_D - LIGHT_D) / 2, (BASE_W - LIGHT_D) / 2, LIGHT_D, LIGHT_D
+      -lightShift - (LIGHT_BG_D - LIGHT_D) / 2, (BASE_W - LIGHT_D) / 2, LIGHT_D, LIGHT_D,
      );
 
      lightShift += LIGHT_BG_D;
@@ -4586,7 +4586,7 @@ function jsx_makeLayout(str) {
    }
 
    trafficLightsGr.translate(
-    activeDocument.width - opts.nmb.railWidth * PT_TO_MM, 0
+    activeDocument.width - opts.nmb.railWidth * PT_TO_MM, 0,
    );
    var trafficLightsGrBottom = trafficLightsGr.duplicate();
    trafficLightsGrBottom.translate(
@@ -4653,7 +4653,7 @@ function jsx_makeLayout(str) {
 
    squardsGr.translate(
     activeDocument.width - opts.nmb.railWidth * PT_TO_MM,
-    -opts.sel.z * PT_TO_MM / 2 - opts.nmb.crossWidth * 1.5 * PT_TO_MM
+    -opts.sel.z * PT_TO_MM / 2 - opts.nmb.crossWidth * 1.5 * PT_TO_MM,
    );
 
   }
@@ -4694,7 +4694,7 @@ function jsx_makeLayout(str) {
 
    miraGr.translate(
     activeDocument.width - opts.nmb.railWidth * PT_TO_MM,
-    -opts.nmb.crossWidth * 4 * PT_TO_MM + shift / 5 * 3.5
+    -opts.nmb.crossWidth * 4 * PT_TO_MM + shift / 5 * 3.5,
    );
 
    function __makeMira(miraGr, color, bgColor, shift) {
@@ -4725,7 +4725,7 @@ function jsx_makeLayout(str) {
     el.setEntirePath([
      [6.8882, shift - 0],
      [7.285, shift - 0],
-     [7.0866, shift - 7.0866]
+     [7.0866, shift - 7.0866],
     ]);
 
     el.closed = true;
@@ -4786,7 +4786,7 @@ function jsx_makeLayout(str) {
      'Geneva-Bold', 'Impact',
      'Nimbus-Sans-Bold', 'NimbusMonoL-Bold',
      'TrebuchetMS-Bold', 'Tahoma-Bold',
-     'Verdana-Bold'
+     'Verdana-Bold',
     ];
 
    // записать шрифты с поддержкой всех символов логических операций в массив
@@ -4812,13 +4812,13 @@ function jsx_makeLayout(str) {
   var plateX = 0, plateY = 0;
 
   /*  try {
-     outLay = doc.layers.getByName(outLayName);
-     lay = outLay.layers.getByName(testLayName);
-     // alert(testLayName);
-    } catch (e) {
-    }
+   outLay = doc.layers.getByName(outLayName);
+   lay = outLay.layers.getByName(testLayName);
+   // alert(testLayName);
+   } catch (e) {
+   }
 
-    if (!outLay) lay = doc.layers.getByName(testLayName);*/
+   if (!outLay) lay = doc.layers.getByName(testLayName);*/
 
   // alert(opts.chk.white_layer);
 
@@ -4872,23 +4872,23 @@ function jsx_makeLayout(str) {
   }
 
   /*   function ___addVr() {
-      vr = lay.pathItems.rectangle(
-       plateY,
-       (plateX - opts.nmb.indentIn) * PT_TO_MM,
-       (+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.indentIn * 2) * PT_TO_MM,
-       (+opts.sel.z - DISTORS) * PT_TO_MM
-      );
-      vr.stroked = false;
-      vr.fillColor = getColor('L', getCMYK(opts, 'L'), 100);
-      vr.fillOverprint = true;
-     }*/
+   vr = lay.pathItems.rectangle(
+   plateY,
+   (plateX - opts.nmb.indentIn) * PT_TO_MM,
+   (+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.indentIn * 2) * PT_TO_MM,
+   (+opts.sel.z - DISTORS) * PT_TO_MM
+   );
+   vr.stroked = false;
+   vr.fillColor = getColor('L', getCMYK(opts, 'L'), 100);
+   vr.fillOverprint = true;
+   }*/
 
   function ___addVr() {
    vr = lay.pathItems.rectangle(
     plateY,
     (plateX - opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
     (+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.railWidth * 2 + +opts.nmb.indentIn * 2) * PT_TO_MM,
-    (+opts.sel.z - DISTORS) * PT_TO_MM
+    (+opts.sel.z - DISTORS) * PT_TO_MM,
    );
    vr.stroked = false;
    vr.fillColor = getColor('L', getCMYK(opts, 'L'), 100);
@@ -4900,7 +4900,7 @@ function jsx_makeLayout(str) {
     plateY,
     (plateX - opts.nmb.railWidth - opts.nmb.indentIn) * PT_TO_MM,
     (+opts.nmb.layoutWidth * +opts.nmb.streams + +opts.nmb.railWidth * 2 + +opts.nmb.indentIn * 2) * PT_TO_MM,
-    (+opts.sel.z - DISTORS) * PT_TO_MM
+    (+opts.sel.z - DISTORS) * PT_TO_MM,
    );
    pr.stroked = false;
    pr.fillColor = getColor('Pr', getCMYK(opts, 'Pr'), 100);
@@ -5175,14 +5175,14 @@ function jsx_makeLayout(str) {
    'Cool Gray 8': 'CG8',
    'Cool Gray 9': 'CG9',
    'Cool Gray 10': 'CG10',
-   'Cool Gray 11': 'CG11'
+   'Cool Gray 11': 'CG11',
   };
 
   for (var key in aliases) {
    if (pantName == key) return aliases[key];
 
    /* if (pantName.match(key)) {
-     return aliases[key] + pantName.slice(-2);
+    return aliases[key] + pantName.slice(-2);
     }*/
   }
   return pantName;
@@ -5373,8 +5373,8 @@ function jsx_makeLayout(str) {
   var lay, parentLay = false;
   var parentLayName = o.parentLayName;
   /* try {
-    lay = doc.layers.getByName(title);
-    if (doc.layers.length > 1) lay.remove();
+   lay = doc.layers.getByName(title);
+   if (doc.layers.length > 1) lay.remove();
    } catch (e) {
    }*/
 
@@ -5497,7 +5497,7 @@ function jsx_makeLayout(str) {
    '0' + (d.getMonth() + 1),
    '' + d.getFullYear(),
    '0' + d.getHours(),
-   '0' + d.getMinutes()
+   '0' + d.getMinutes(),
   ];
   for (var i = 0; i < d.length; i++) {
    d[i] = d[i].slice(-2);
